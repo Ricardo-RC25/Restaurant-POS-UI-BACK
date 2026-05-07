@@ -51,7 +51,7 @@ const getMenuItems = async (req, res) => {
     const formatted = items.map(item => ({
       ...item,
       image_url: item.image
-        ? `http://localhost:3000/uploads/${item.image}`
+        ? `https://backpos.thecomputists.com/${item.image}`
         : null,
     }));
 
